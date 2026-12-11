@@ -1,0 +1,10 @@
+split,event_id,reference_ms,sensor_ms
+calibration,cal-01,1000,1037
+calibration,cal-02,2000,2039
+calibration,cal-03,3000,3041
+calibration,cal-04,4000,4043
+evaluation,eval-01,11000,11038
+evaluation,eval-02,12000,12040
+evaluation,eval-03,13000,13042
+evaluation,eval-04,14000,14044
+

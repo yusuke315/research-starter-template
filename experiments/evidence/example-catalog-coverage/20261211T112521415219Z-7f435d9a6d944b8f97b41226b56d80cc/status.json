@@ -1,0 +1,22 @@
+{
+  "schema_version": 6,
+  "run_id": "20261211T112521415219Z-7f435d9a6d944b8f97b41226b56d80cc",
+  "started_at": "2026-12-11T11:25:21.415219+00:00",
+  "status": "failed",
+  "experiment_id": "example-catalog-coverage",
+  "plan_version": "example-catalog-coverage v1",
+  "research_plan_version": "synthetic-studies v1",
+  "host": "redacted",
+  "pid": 184797,
+  "stage": "evaluate",
+  "finished_at": "2026-12-11T11:25:21.424875+00:00",
+  "error": "ValueError: catalog-years-example v1 input SHA-256 mismatch: tests/fixtures/catalog_years.csv (47a2c032a772c408c1d2259476b9b869ee857de31c9884ba382f92730d13d00d)",
+  "snapshot_root": "snapshot",
+  "captured_sha256": {
+    "scripts/run_example.py": "49e2b718126c922770928fb09350494cca01de7dcfbe68c380baf85e750983ba",
+    "scripts/describe_example.py": "48b5b2b6df3ff06b525d187188259319ef2dbbc11a7e3549851022a4fa8d16f4",
+    "docs/plans/synthetic-studies-v1.md": "77483d33d04d50541dfc9b61058f5bd4b85d54ab09728961b743e8117aa347d6",
+    "experiments/plans/example-catalog-coverage-v1.md": "3f6011eda7f2db14ec659b6786bbabbf32d0237abb3068511216e765d4dc1b89",
+    "tests/fixtures/catalog_years.csv": "47a2c032a772c408c1d2259476b9b869ee857de31c9884ba382f92730d13d00d"
+  }
+}

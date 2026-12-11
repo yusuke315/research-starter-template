@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+/results/
+/dist/
+# Keep the register visible even when a global ignore rule excludes data/.
+!/data/
+/data/*
+!/data/README.md
+!/tests/fixtures/clock_pairs.csv
+!/tests/fixtures/catalog_years.csv
+# Keep the shared synthetic trial tables and records with their snapshots.
+!/experiments/adoptions.tsv
+!/experiments/evidence/**/*.csv
+!/experiments/evidence/**/*.json

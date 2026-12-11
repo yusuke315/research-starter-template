@@ -1,0 +1,12 @@
+{
+  "schema_version": 6,
+  "run_id": "20261211T112449316407Z-d12b3099781b4b97ab3c2827013cc684",
+  "started_at": "2026-12-11T11:24:49.316407+00:00",
+  "status": "succeeded",
+  "experiment_id": "example-clock-offset",
+  "plan_version": "example-clock-offset v1",
+  "research_plan_version": "synthetic-studies v1",
+  "host": "redacted",
+  "pid": 176833,
+  "finished_at": "2026-12-11T11:24:49.324712+00:00"
+}

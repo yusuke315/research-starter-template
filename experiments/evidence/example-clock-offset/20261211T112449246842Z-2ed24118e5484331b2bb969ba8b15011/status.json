@@ -1,0 +1,21 @@
+{
+  "schema_version": 6,
+  "run_id": "20261211T112449246842Z-2ed24118e5484331b2bb969ba8b15011",
+  "started_at": "2026-12-11T11:24:49.246842+00:00",
+  "status": "failed",
+  "experiment_id": "example-clock-offset",
+  "plan_version": "example-clock-offset v1",
+  "research_plan_version": "synthetic-studies v1",
+  "host": "redacted",
+  "pid": 176829,
+  "stage": "evaluate",
+  "finished_at": "2026-12-11T11:24:49.264391+00:00",
+  "error": "ValueError: clock-pairs-example v1 input SHA-256 mismatch: tests/fixtures/clock_pairs.csv (432fc5ae2683fa2ce6cd2d1e7d9e57994a347dc8da392cfa84ac06e05ade37d6)",
+  "snapshot_root": "snapshot",
+  "captured_sha256": {
+    "scripts/run_example.py": "49e2b718126c922770928fb09350494cca01de7dcfbe68c380baf85e750983ba",
+    "docs/plans/synthetic-studies-v1.md": "77483d33d04d50541dfc9b61058f5bd4b85d54ab09728961b743e8117aa347d6",
+    "experiments/plans/example-clock-offset-v1.md": "18ea2fb606366e803b56e4990e10a2c04df0ed85137f921d7fd24b71b8ad5f06",
+    "tests/fixtures/clock_pairs.csv": "432fc5ae2683fa2ce6cd2d1e7d9e57994a347dc8da392cfa84ac06e05ade37d6"
+  }
+}

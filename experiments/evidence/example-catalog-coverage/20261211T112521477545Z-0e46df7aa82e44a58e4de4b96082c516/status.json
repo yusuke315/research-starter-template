@@ -1,0 +1,12 @@
+{
+  "schema_version": 6,
+  "run_id": "20261211T112521477545Z-0e46df7aa82e44a58e4de4b96082c516",
+  "started_at": "2026-12-11T11:25:21.477545+00:00",
+  "status": "succeeded",
+  "experiment_id": "example-catalog-coverage",
+  "plan_version": "example-catalog-coverage v1",
+  "research_plan_version": "synthetic-studies v1",
+  "host": "redacted",
+  "pid": 184895,
+  "finished_at": "2026-12-11T11:25:21.486722+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "experiment_id": "example-catalog-coverage",
+  "run_id": "20261211T112521477545Z-0e46df7aa82e44a58e4de4b96082c516",
+  "command": "python3 scripts/run_example.py --study descriptive",
+  "python_version": "3.12.3",
+  "git_head": null,
+  "git_source_dirty": null,
+  "input_version": "catalog-years-example v1",
+  "plan_version": "example-catalog-coverage v1",
+  "plan_sha256": {
+    "experiments/plans/example-catalog-coverage-v1.md": "3f6011eda7f2db14ec659b6786bbabbf32d0237abb3068511216e765d4dc1b89"
+  },
+  "research_plan_version": "synthetic-studies v1",
+  "research_plan_sha256": {
+    "docs/plans/synthetic-studies-v1.md": "77483d33d04d50541dfc9b61058f5bd4b85d54ab09728961b743e8117aa347d6"
+  },
+  "snapshot_root": "snapshot",
+  "inputs_sha256": {
+    "tests/fixtures/catalog_years.csv": "c607acae4952a962835787fa1e28f8781393b45d8cb79937585e1580bcea4417"
+  },
+  "code_sha256": {
+    "scripts/run_example.py": "49e2b718126c922770928fb09350494cca01de7dcfbe68c380baf85e750983ba",
+    "scripts/describe_example.py": "48b5b2b6df3ff06b525d187188259319ef2dbbc11a7e3549851022a4fa8d16f4"
+  },
+  "outputs_sha256": {
+    "metrics.csv": "b223a48fea1e7b247f6ac9e7fbfb9b4575edf424009b294310666622e4430d96"
+  },
+  "catalog_records": 8,
+  "missing_years": 2,
+  "missing_percent": 25.0,
+  "within_limit": true,
+  "schema_version": 6,
+  "status_sha256": "319f2a1a18ac310d3a8743d511c46fa67a0d5f2968e72df51f1968da62b48ea1"
+}

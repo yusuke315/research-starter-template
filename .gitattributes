@@ -1,0 +1,6 @@
+tests/fixtures/clock_pairs.csv text eol=lf
+tests/fixtures/catalog_years.csv text eol=lf
+docs/plans/*.md text eol=lf
+experiments/plans/*.md text eol=lf
+# Manifests identify the exact bytes captured by each run.
+experiments/evidence/** -text
